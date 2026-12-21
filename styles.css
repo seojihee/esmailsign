@@ -96,12 +96,24 @@ h2 {
 }
 
 .field-label,
-.field span {
+.field > span {
   display: block;
   margin-bottom: 8px;
   color: var(--muted);
   font-size: 12px;
   font-weight: 600;
+}
+
+.field-label-row {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+}
+
+.field-hint {
+  color: #9aa3ab;
+  font-size: 11px;
+  font-weight: 400;
 }
 
 .company-chips {

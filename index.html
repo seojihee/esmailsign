@@ -12,10 +12,9 @@
   <div class="app">
     <header class="app-header">
       <div>
-        <p class="eyebrow">Internal Tool</p>
         <h1>이메일 서명 생성기</h1>
       </div>
-      <p class="header-note">법인을 고르고 정보를 입력하면 아웃룩용 서명이 바로 만들어집니다.</p>
+      <p class="header-note">법인 선택후 개인 정보를 입력하면 아웃룩용 메일 서명이 생성됩니다.</p>
     </header>
 
     <main class="layout">
@@ -37,7 +36,7 @@
             <input id="title" type="text" value="직급" placeholder="직급" />
           </label>
           <label class="field field-span">
-            <span>소속명 / 팀명</span>
+            <span>소속</span>
             <input id="team" type="text" value="소속" placeholder="소속명" />
           </label>
           <label class="field">
@@ -49,7 +48,10 @@
             <input id="email" type="email" value="mail@unives.kr" placeholder="mail@unives.kr" />
           </label>
           <label class="field field-span">
-            <span>전화 T</span>
+            <span class="field-label-row">
+              <span>자리번호 T</span>
+              <span class="field-hint">자리번호가 없다면 비워두세요.</span>
+            </span>
             <input id="tel" type="text" value="02-735-0000" placeholder="02-735-0000" />
           </label>
           <label class="field field-span">
